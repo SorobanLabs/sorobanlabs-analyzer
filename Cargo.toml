@@ -26,7 +26,7 @@ analyzer-auth = { path = "crates/analyzer-auth" }
 analyzer-evidence = { path = "crates/analyzer-evidence" }
 analyzer-report = { path = "crates/analyzer-report" }
 analyzer-rehearsal = { path = "crates/analyzer-rehearsal" }
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 serde_json = "=1.0.151"
 thiserror = "=2.0.21"
 sha2 = "=0.10.9"
